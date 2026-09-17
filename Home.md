@@ -1,5 +1,7 @@
 # Naruto Overhaul Wiki
 
+<img src="images/ModIcon.png" width="64" height="64" alt="Naruto Overhaul icon">
+
 Naruto Overhaul is a free, non-commercial fan mod for [tModLoader](https://tmodloader.net/) that adds a chakra resource system, jutsu-style weapons, custom bosses, and transformation states inspired by the *Naruto* series.
 
 > This mod is a fan work and is not affiliated with or endorsed by Shueisha, VIZ Media, Studio Pierrot, or TV Tokyo. Not for commercial use.

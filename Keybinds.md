@@ -1,5 +1,7 @@
 # Keybinds
 
+<img src="images/ShinobiHandbookItem.png" width="28" alt="">
+
 All bound and rebindable via **Settings > Controls > Keybinds**. A new character's starter **Shinobi Handbook** item lists these in its tooltip as an in-game reminder.
 
 | Keybind | Default | Purpose |
